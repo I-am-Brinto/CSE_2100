@@ -1,1 +1,3 @@
-# CSE_2100
+# flutter_application_1
+
+A new Flutter project.

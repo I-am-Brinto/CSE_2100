@@ -1,0 +1,1 @@
+This is a placeholder file to avoid accidental path reference mistakes.
